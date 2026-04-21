@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tenant Bill Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-card fade-in">
+        <h2>Tenant Bill Calculator</h2>
+        <p class="subtitle">Monthly Calculation</p>
+
+        <div class="input-group">
+            <label for="rent">Room Rent (৳)</label>
+            <input type="number" id="rent" placeholder="0.00" min="0">
+        </div>
+
+        <div class="input-group">
+            <label for="utilities">Utilities (৳)</label>
+            <input type="number" id="utilities" placeholder="0.00" min="0">
+        </div>
+
+        <div class="input-group">
+            <label for="internet">Internet Bill (৳)</label>
+            <input type="number" id="internet" placeholder="0.00" min="0">
+        </div>
+
+        <div class="input-group">
+            <label for="electricity">Electricity Bill (৳)</label>
+            <input type="number" id="electricity" placeholder="0.00" min="0">
+        </div>
+
+        <button onclick="calculateBill()">Calculate Total</button>
+
+        <div id="result-box" class="result-box hidden">
+            <h3>Monthly Summary</h3>
+            <p id="summary-text"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
